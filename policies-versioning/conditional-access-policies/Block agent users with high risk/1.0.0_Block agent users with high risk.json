@@ -1,0 +1,61 @@
+{
+    "templateId": "a1b2c3d4-1111-4aaa-bbbb-000000000001",
+    "displayName": "Block agent users with high risk",
+    "state": "enabledForReportingButNotEnforced",
+    "partialEnablementStrategy": null,
+    "sessionControls": null,
+    "conditions": {
+        "actionsAndDestinations": null,
+        "userRiskLevels": [],
+        "signInRiskLevels": [],
+        "clientAppTypes": [
+            "all"
+        ],
+        "agentIdRiskLevels": "high",
+        "platforms": null,
+        "locations": null,
+        "times": null,
+        "deviceStates": null,
+        "devices": null,
+        "clientApplications": null,
+        "applications": {
+            "includeApplications": [
+                "All"
+            ],
+            "excludeApplications": [],
+            "includeUserActions": [],
+            "includeAuthenticationContextClassReferences": [],
+            "applicationFilter": null,
+            "includeAgentActions": []
+        },
+        "users": {
+            "userFilter": null,
+            "includeUsers": [
+                "None"
+            ],
+            "excludeUsers": [],
+            "includeGroups": [],
+            "excludeGroups": [],
+            "includeRoles": [],
+            "excludeRoles": [],
+            "includeGuestsOrExternalUsers": null,
+            "excludeGuestsOrExternalUsers": null
+        },
+        "agents": {
+            "includeAgentUsers": [
+                "All"
+            ],
+            "excludeAgentUsers": [],
+            "agentFilter": null
+        }
+    },
+    "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+            "block"
+        ],
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "authenticationStrength": null
+    }
+}

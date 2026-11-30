@@ -1,0 +1,61 @@
+{
+    "templateId": "a1b2c3d4-2222-4bbb-cccc-000000000002",
+    "displayName": "Block assistive agent flows with high risk",
+    "state": "enabledForReportingButNotEnforced",
+    "partialEnablementStrategy": null,
+    "sessionControls": null,
+    "conditions": {
+        "actionsAndDestinations": null,
+        "userRiskLevels": [],
+        "signInRiskLevels": [],
+        "clientAppTypes": [
+            "all"
+        ],
+        "agentSessionRiskLevels": "high",
+        "platforms": null,
+        "locations": null,
+        "times": null,
+        "deviceStates": null,
+        "devices": null,
+        "clientApplications": null,
+        "applications": {
+            "includeApplications": [
+                "All"
+            ],
+            "excludeApplications": [],
+            "includeUserActions": [],
+            "includeAuthenticationContextClassReferences": [],
+            "applicationFilter": null,
+            "includeAgentActions": []
+        },
+        "users": {
+            "userFilter": null,
+            "includeUsers": [
+                "All"
+            ],
+            "excludeUsers": [],
+            "includeGroups": [],
+            "excludeGroups": [],
+            "includeRoles": [],
+            "excludeRoles": [],
+            "includeGuestsOrExternalUsers": null,
+            "excludeGuestsOrExternalUsers": null
+        },
+        "agents": null,
+        "agentContext": {
+            "includeAgentContexts": [
+                "allAgentAssistedFlows"
+            ],
+            "excludeAgentContexts": []
+        }
+    },
+    "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+            "block"
+        ],
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "authenticationStrength": null
+    }
+}
