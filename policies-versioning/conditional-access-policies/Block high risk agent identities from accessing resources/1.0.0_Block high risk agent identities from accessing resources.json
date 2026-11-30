@@ -1,0 +1,64 @@
+{
+    "templateId": "6bdcbbb7-ebd1-4f8f-a02f-652db0e3665d",
+    "displayName": "Block high risk agent identities from accessing resources",
+    "state": "enabledForReportingButNotEnforced",
+    "partialEnablementStrategy": null,
+    "sessionControls": null,
+    "conditions": {
+        "actionsAndDestinations": null,
+        "userRiskLevels": [],
+        "signInRiskLevels": [],
+        "clientAppTypes": [
+            "all"
+        ],
+        "agentIdRiskLevels": "high",
+        "platforms": null,
+        "locations": null,
+        "times": null,
+        "deviceStates": null,
+        "devices": null,
+        "clientApplications": {
+            "includeServicePrincipals": [],
+            "includeAgentIdServicePrincipals": [
+                "All"
+            ],
+            "excludeServicePrincipals": [],
+            "excludeAgentIdServicePrincipals": [],
+            "servicePrincipalFilter": null,
+            "agentIdServicePrincipalFilter": null
+        },
+        "applications": {
+            "includeApplications": [
+                "All"
+            ],
+            "excludeApplications": [],
+            "includeUserActions": [],
+            "includeAuthenticationContextClassReferences": [],
+            "applicationFilter": null,
+            "includeAgentActions": []
+        },
+        "users": {
+            "userFilter": null,
+            "includeUsers": [
+                "None"
+            ],
+            "excludeUsers": [],
+            "includeGroups": [],
+            "excludeGroups": [],
+            "includeRoles": [],
+            "excludeRoles": [],
+            "includeGuestsOrExternalUsers": null,
+            "excludeGuestsOrExternalUsers": null
+        },
+        "agents": null
+    },
+    "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+            "block"
+        ],
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "authenticationStrength": null
+    }
+}
