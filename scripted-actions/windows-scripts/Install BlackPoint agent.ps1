@@ -10,8 +10,7 @@ Configure these secure variables in Nerdio Manager under Settings->Integrations:
     BPAuthToken - the environment-wide authentication token shared across customers.
 Replace the legacy BPCustomerUID and BPCompanyEXE configuration with these two
 variables, using the unified-agent customer ID and token supplied by Blackpoint.
-Do not put credentials in this script. The vendor-required installer arguments
-expose the token on the process command line to users/tools with sufficient access.
+Do not put credentials in this script.
 Only exit code 0 is treated as success; other codes fail without an automatic reboot.
 #>
 
