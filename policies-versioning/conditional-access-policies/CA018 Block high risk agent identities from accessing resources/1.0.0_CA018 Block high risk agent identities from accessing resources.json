@@ -1,6 +1,6 @@
 {
-    "templateId": "a1b2c3d4-1111-4aaa-bbbb-000000000001",
-    "displayName": "Block agent users with high risk",
+    "templateId": "6bdcbbb7-ebd1-4f8f-a02f-652db0e3665d",
+    "displayName": "CA018: Block high risk agent identities from accessing resources",
     "state": "enabledForReportingButNotEnforced",
     "partialEnablementStrategy": null,
     "sessionControls": null,
@@ -17,7 +17,16 @@
         "times": null,
         "deviceStates": null,
         "devices": null,
-        "clientApplications": null,
+        "clientApplications": {
+            "includeServicePrincipals": [],
+            "includeAgentIdServicePrincipals": [
+                "All"
+            ],
+            "excludeServicePrincipals": [],
+            "excludeAgentIdServicePrincipals": [],
+            "servicePrincipalFilter": null,
+            "agentIdServicePrincipalFilter": null
+        },
         "applications": {
             "includeApplications": [
                 "All"
@@ -41,13 +50,7 @@
             "includeGuestsOrExternalUsers": null,
             "excludeGuestsOrExternalUsers": null
         },
-        "agents": {
-            "includeAgentUsers": [
-                "All"
-            ],
-            "excludeAgentUsers": [],
-            "agentFilter": null
-        }
+        "agents": null
     },
     "grantControls": {
         "operator": "OR",

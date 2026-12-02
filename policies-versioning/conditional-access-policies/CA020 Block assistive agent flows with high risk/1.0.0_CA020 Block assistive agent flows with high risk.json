@@ -1,6 +1,6 @@
 {
-    "templateId": "6bdcbbb7-ebd1-4f8f-a02f-652db0e3665d",
-    "displayName": "Block high risk agent identities from accessing resources",
+    "templateId": "a1b2c3d4-2222-4bbb-cccc-000000000002",
+    "displayName": "CA020: Block assistive agent flows with high risk",
     "state": "enabledForReportingButNotEnforced",
     "partialEnablementStrategy": null,
     "sessionControls": null,
@@ -11,22 +11,13 @@
         "clientAppTypes": [
             "all"
         ],
-        "agentIdRiskLevels": "high",
+        "agentSessionRiskLevels": "high",
         "platforms": null,
         "locations": null,
         "times": null,
         "deviceStates": null,
         "devices": null,
-        "clientApplications": {
-            "includeServicePrincipals": [],
-            "includeAgentIdServicePrincipals": [
-                "All"
-            ],
-            "excludeServicePrincipals": [],
-            "excludeAgentIdServicePrincipals": [],
-            "servicePrincipalFilter": null,
-            "agentIdServicePrincipalFilter": null
-        },
+        "clientApplications": null,
         "applications": {
             "includeApplications": [
                 "All"
@@ -40,7 +31,7 @@
         "users": {
             "userFilter": null,
             "includeUsers": [
-                "None"
+                "All"
             ],
             "excludeUsers": [],
             "includeGroups": [],
@@ -50,7 +41,13 @@
             "includeGuestsOrExternalUsers": null,
             "excludeGuestsOrExternalUsers": null
         },
-        "agents": null
+        "agents": null,
+        "agentContext": {
+            "includeAgentContexts": [
+                "allAgentAssistedFlows"
+            ],
+            "excludeAgentContexts": []
+        }
     },
     "grantControls": {
         "operator": "OR",

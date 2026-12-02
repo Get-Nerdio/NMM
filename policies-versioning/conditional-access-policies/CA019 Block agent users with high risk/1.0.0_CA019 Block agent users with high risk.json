@@ -1,6 +1,6 @@
 {
-    "templateId": "a1b2c3d4-2222-4bbb-cccc-000000000002",
-    "displayName": "Block assistive agent flows with high risk",
+    "templateId": "a1b2c3d4-1111-4aaa-bbbb-000000000001",
+    "displayName": "CA019: Block agent users with high risk",
     "state": "enabledForReportingButNotEnforced",
     "partialEnablementStrategy": null,
     "sessionControls": null,
@@ -11,7 +11,7 @@
         "clientAppTypes": [
             "all"
         ],
-        "agentSessionRiskLevels": "high",
+        "agentIdRiskLevels": "high",
         "platforms": null,
         "locations": null,
         "times": null,
@@ -31,7 +31,7 @@
         "users": {
             "userFilter": null,
             "includeUsers": [
-                "All"
+                "None"
             ],
             "excludeUsers": [],
             "includeGroups": [],
@@ -41,12 +41,12 @@
             "includeGuestsOrExternalUsers": null,
             "excludeGuestsOrExternalUsers": null
         },
-        "agents": null,
-        "agentContext": {
-            "includeAgentContexts": [
-                "allAgentAssistedFlows"
+        "agents": {
+            "includeAgentUsers": [
+                "All"
             ],
-            "excludeAgentContexts": []
+            "excludeAgentUsers": [],
+            "agentFilter": null
         }
     },
     "grantControls": {
